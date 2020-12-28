@@ -13,13 +13,24 @@ A user can scan the QR code using their camera application on their phone, the Q
 
 My objectives are:
 o	Create an application.
+
 o	Create a website.
+
 o	Create SQL database.
+
 o	Generate unique QR code from application.
+
 o	Link website and application to database.
+
 o	Create an Azure Dev-Ops account
+
 o	Create a git repository within
+
 o	Create build pipeline that get automatically triggered upon a merge to the dev branch
+
 o	Implement features by creating feature branches, merge the code to the dev branch by creating a pull request
+
 o	See that the build pipeline gets triggered
+
 o	Create a deployment pipeline that deploys a new build to the cloud service.
+
