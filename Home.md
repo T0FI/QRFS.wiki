@@ -12,6 +12,7 @@ My aim for this is to create an application that an artist can use to add a desc
 A user can scan the QR code using their camera application on their phone, the QR code will re-direct them to a website where they can read about an artist’s project and rate it out of 5 stars with some feedback (which is optional) and submit it back to them where the artist can view what people think about their project.
 
 My objectives are:
+
 o	Create an application.
 
 o	Create a website.
